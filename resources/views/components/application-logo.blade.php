@@ -1,0 +1,1 @@
+<img src="{{ asset('images/absenX.svg') }}" alt="Logo" class="w-auto h-auto">

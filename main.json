@@ -1,0 +1,733 @@
+[
+    {
+        "name": "Ciawi",
+        "domain": "ciawi.desa.id"
+    },
+    {
+        "name": "Legokhuni",
+        "domain": "legokhuni.desa.id"
+    },
+    {
+        "name": "Nangerang",
+        "domain": "nangerang.desa.id"
+    },
+    {
+        "name": "Raharja",
+        "domain": "raharja.desa.id"
+    },
+    {
+        "name": "Sakambang",
+        "domain": "sakambang.desa.id"
+    },
+    {
+        "name": "Sumurugul",
+        "domain": "sumurugul.desa.id"
+    },
+    {
+        "name": "Taringgul tonggoh",
+        "domain": "taringgultonggoh.desa.id"
+    },
+    {
+        "name": "Taringgul tengah",
+        "domain": "taringgultengah.desa.id"
+    },
+    {
+        "name": "Cibuntu",
+        "domain": "cibuntu.desa.id"
+    },
+    {
+        "name": "Wanasari",
+        "domain": "wanasari-purwakarta.desa.id"
+    },
+    {
+        "name": "Babakan",
+        "domain": "babakan-purwakarta.desa.id"
+    },
+    {
+        "name": "Nagrog",
+        "domain": "nagrog-purwakarta.desa.id"
+    },
+    {
+        "name": "Wanayasa",
+        "domain": "wanayasa.desa.id"
+    },
+    {
+        "name": "Sukadami",
+        "domain": "sukadami-purwakarta.desa.id"
+    },
+    {
+        "name": "Simpang",
+        "domain": "simpang.desa.id"
+    },
+    {
+        "name": "Legoksari",
+        "domain": "legoksari.desa.id"
+    },
+    {
+        "name": "Linggamukti",
+        "domain": "linggamukti.desa.id"
+    },
+    {
+        "name": "Nangewer",
+        "domain": "nangewer.desa.id"
+    },
+    {
+        "name": "Pasirangin",
+        "domain": "pasirangin.desa.id"
+    },
+    {
+        "name": "Sawit",
+        "domain": "sawit.desa.id"
+    },
+    {
+        "name": "Sirnamanah",
+        "domain": "sirnamanah.desa.id"
+    },
+    {
+        "name": "Cilingga",
+        "domain": "cilingga.desa.id"
+    },
+    {
+        "name": "Depok",
+        "domain": "depok-purwakarta.desa.id"
+    },
+    {
+        "name": "Linggasari",
+        "domain": "linggasari-purwakarta.desa.id"
+    },
+    {
+        "name": "Nagrak",
+        "domain": "nagrak-purwakarta.desa.id"
+    },
+    {
+        "name": "Neglasari",
+        "domain": "neglasari-purwakarta.desa.id"
+    },
+    {
+        "name": "Mekarsari",
+        "domain": "mekarsari-purwakarta.desa.id"
+    },
+    {
+        "name": "Darangdan",
+        "domain": "darangdan.desa.id"
+    },
+    {
+        "name": "Sadarkarya",
+        "domain": "sadarkarya.desa.id"
+    },
+    {
+        "name": "Gunung hejo",
+        "domain": "gununghejo.desa.id"
+    },
+    {
+        "name": "Ciracas",
+        "domain": "ciracas.desa.id"
+    },
+    {
+        "name": "Gardu",
+        "domain": "gardu.desa.id"
+    },
+    {
+        "name": "Kiarapedes",
+        "domain": "kiarapedes.desa.id"
+    },
+    {
+        "name": "Parakangarokgek",
+        "domain": "parakangarokgek.desa.id"
+    },
+    {
+        "name": "Pusaka Mulya",
+        "domain": "pusakamulya.desa.id"
+    },
+    {
+        "name": "Taringgullandeuh",
+        "domain": "taringgullandeuh-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibeber",
+        "domain": "cibeber-purwakarta.desa.id"
+    },
+    {
+        "name": "Margaluyu",
+        "domain": "margaluyu-purwakarta.desa.id"
+    },
+    {
+        "name": "Sumbersari",
+        "domain": "sumbersari-purwakarta.desa.id"
+    },
+    {
+        "name": "Mekarjaya",
+        "domain": "mekarjaya-purwakarta@desa.id"
+    },
+    {
+        "name": "Campakasari",
+        "domain": "campakasari.desa.id"
+    },
+    {
+        "name": "Cijaya",
+        "domain": "cijaya.desa.id"
+    },
+    {
+        "name": "Cirende",
+        "domain": "cirende.desa.id"
+    },
+    {
+        "name": "Cikumpay",
+        "domain": "cikumpay.desa.id"
+    },
+    {
+        "name": "Cijunti",
+        "domain": "cijunti.desa.id"
+    },
+    {
+        "name": "Kertamukti",
+        "domain": "kertamukti-purwakarta.desa.id"
+    },
+    {
+        "name": "Cisaat",
+        "domain": "cisaat-purwakarta.desa.id"
+    },
+    {
+        "name": "Campaka",
+        "domain": "campaka-purwakarta.desa.id"
+    },
+    {
+        "name": "Cimahi",
+        "domain": "cimahi-purwakarta.desa.id"
+    },
+    {
+        "name": "Benteng",
+        "domain": "benteng-purwakarta.desa.id"
+    },
+    {
+        "name": "Bungurjaya",
+        "domain": "bungurjaya.desa.id"
+    },
+    {
+        "name": "Galudra",
+        "domain": "galudra.desa.id"
+    },
+    {
+        "name": "Gurudug",
+        "domain": "gurudug.desa.id"
+    },
+    {
+        "name": "Parakansalam",
+        "domain": "parakansalam.desa.id"
+    },
+    {
+        "name": "Salamjaya",
+        "domain": "salamjaya.desa.id"
+    },
+    {
+        "name": "Salem",
+        "domain": "salem-purwakarta.desa.id"
+    },
+    {
+        "name": "Situ",
+        "domain": "situ.desa.id"
+    },
+    {
+        "name": "Tanjungsari",
+        "domain": "tanjungsari-purwakarta.desa.id"
+    },
+    {
+        "name": "Pondokbungur",
+        "domain": "pondokbungur-purwakarta.desa.id"
+    },
+    {
+        "name": "Sukajadi",
+        "domain": "sukajadi-purwakarta.desa.id"
+    },
+    {
+        "name": "Salammulya",
+        "domain": "salammulya.desa.id"
+    },
+    {
+        "name": "Cijati",
+        "domain": "cijati-purwakarta.desa.id"
+    },
+    {
+        "name": "Ciramahilir",
+        "domain": "ciramahilir.desa.id"
+    },
+    {
+        "name": "Citamiang",
+        "domain": "citamiang-purwakarta.desa.id"
+    },
+    {
+        "name": "Gunung Karung",
+        "domain": "gunungkarung-purwakarta.desa.id"
+    },
+    {
+        "name": "Pasir Jambu",
+        "domain": "pasirjambu-purwakarta.desa.id"
+    },
+    {
+        "name": "Sinargalih",
+        "domain": "sinargalih-purwakarta.desa.id"
+    },
+    {
+        "name": "Sukamukti",
+        "domain": "sukamukti-purwakarta.desa.id"
+    },
+    {
+        "name": "Tegal Datar",
+        "domain": "tegaldatar-purwakarta.desa.id"
+    },
+    {
+        "name": "Batutumpang",
+        "domain": "batutumpang.desa.id"
+    },
+    {
+        "name": "Cadasmekar",
+        "domain": "cadasmekar.desa.id"
+    },
+    {
+        "name": "Cisarua",
+        "domain": "cisarua-purwakarta.desa.id"
+    },
+    {
+        "name": "Citalang",
+        "domain": "citalang.desa.id"
+    },
+    {
+        "name": "Galumpit",
+        "domain": "galumpit.desa.id"
+    },
+    {
+        "name": "Tegalsari",
+        "domain": "tegalsari-purwakarta.desa.id"
+    },
+    {
+        "name": "Tegalwaru",
+        "domain": "tegalwaru.desa.id"
+    },
+    {
+        "name": "Warungjeruk",
+        "domain": "warungjeruk-purwakarta.desa.id"
+    },
+    {
+        "name": "Cadassari",
+        "domain": "cadassari.desa.id"
+    },
+    {
+        "name": "Karoya",
+        "domain": "karoya.desa.id"
+    },
+    {
+        "name": "Sukahaji",
+        "domain": "sukahaji.desa.id"
+    },
+    {
+        "name": "Sukamulya",
+        "domain": "sukamulya-purwakarta.desa.id"
+    },
+    {
+        "name": "Pasanggrahan",
+        "domain": "pasanggrahan-tegalwaru.desa.id"
+    },
+
+    {
+        "name": "Pasanggrahan",
+        "domain": "pasanggrahan-purwakarta.desa.id"
+    },
+    {
+        "name": "Bojong Barat",
+        "domain": "bojongbarat.desa.id"
+    },
+    {
+        "name": "Bojong Timur",
+        "domain": "bojongtimur.desa.id"
+    },
+    {
+        "name": "Cihanjawar",
+        "domain": "cihanjawar.desa.id"
+    },
+    {
+        "name": "Cikeris",
+        "domain": "cikeris.desa.id"
+    },
+    {
+        "name": "Cileunca",
+        "domain": "cileunca.desa.id"
+    },
+    {
+        "name": "Cipeundeuy",
+        "domain": "cipeundeuy.desa.id"
+    },
+    {
+        "name": "Kertasari",
+        "domain": "kertasari-purwakarta.desa.id"
+    },
+    {
+        "name": "Pangkalan",
+        "domain": "pangkalan-purwakarta.desa.id"
+    },
+    {
+        "name": "Pawenang",
+        "domain": "pawenang.desa.id"
+    },
+    {
+        "name": "Sukamanah",
+        "domain": "sukamanah-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibingbin",
+        "domain": "cibingbin.desa.id"
+    },
+    {
+        "name": "Sindangsari",
+        "domain": "sindangsari-purwakarta.desa.id"
+    },
+    {
+        "name": "Sindangpanon",
+        "domain": "sindangpanon-purwakarta.desa.id"
+    },
+    {
+        "name": "Anjun",
+        "domain": "anjun.desa.id"
+    },
+    {
+        "name": "Babakansari",
+        "domain": "babakansari-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibogogirang",
+        "domain": "cibogogirang.desa.id"
+    },
+    {
+        "name": "Cibogohilir",
+        "domain": "cibogohilir.desa.id"
+    },
+    {
+        "name": "Citeko",
+        "domain": "citeko.desa.id"
+    },
+    {
+        "name": "Citekokaler",
+        "domain": "citekokaler.desa.id"
+    },
+    {
+        "name": "Gandamekar",
+        "domain": "gandamekar.desa.id"
+    },
+    {
+        "name": "Gandasoli",
+        "domain": "gandasoli.desa.id"
+    },
+    {
+        "name": "Linggarsari",
+        "domain": "linggarsari.desa.id"
+    },
+    {
+        "name": "Liunggunung",
+        "domain": "liunggunung.desa.id"
+    },
+    {
+        "name": "Palinggihan",
+        "domain": "palinggihan.desa.id"
+    },
+    {
+        "name": "Pamoyanan",
+        "domain": "pamoyanan.desa.id"
+    },
+    {
+        "name": "Rawasari",
+        "domain": "rawasari.desa.id"
+    },
+    {
+        "name": "Sempur",
+        "domain": "sempur.desa.id"
+    },
+    {
+        "name": "Sindangsari",
+        "domain": "sindangsari-plered.desa.id"
+    },
+    {
+        "name": "Plered",
+        "domain": "plered.desa.id"
+    },
+
+    {
+        "name": "Cinangka",
+        "domain": "cinangka.desa.id"
+    },
+    {
+        "name": "Ciwangi",
+        "domain": "ciwangi.desa.id"
+    },
+    {
+        "name": "Dangdeur",
+        "domain": "dangdeur.desa.id"
+    },
+    {
+        "name": "Karangmukti",
+        "domain": "karangmukti-purwakarta.desa.id"
+    },
+    {
+        "name": "Wanakerta",
+        "domain": "wanakerta.desa.id"
+    },
+    {
+        "name": "Cibening",
+        "domain": "cibening.desa.id"
+    },
+    {
+        "name": "Bungursari",
+        "domain": "bungursari.desa.id"
+    },
+    {
+        "name": "Cibodas",
+        "domain": "cibodas-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibungur",
+        "domain": "cibungur.desa.id"
+    },
+    {
+        "name": "Cikopo",
+        "domain": "cikopo.desa.id"
+    },
+    {
+        "name": "Ciririp",
+        "domain": "ciririp.desa.id"
+    },
+    {
+        "name": "Kertamanah",
+        "domain": "kertamanah.desa.id"
+    },
+    {
+        "name": "Kutamanah",
+        "domain": "kutamanah.desa.id"
+    },
+    {
+        "name": "Parungbanteng",
+        "domain": "parungbanteng.desa.id"
+    },
+    {
+        "name": "Sukasari",
+        "domain": "sukasari-purwakarta.desa.id"
+    },
+
+    {
+        "name": "Cianting",
+        "domain": "cianting.desa.id"
+    },
+    {
+        "name": "Cianting Utara",
+        "domain": "ciantingutara.desa.id"
+    },
+    {
+        "name": "Cibodas",
+        "domain": "cibodas-sukatani.desa.id"
+    },
+    {
+        "name": "Cijantung",
+        "domain": "cijantung.desa.id"
+    },
+    {
+        "name": "Cilalawi",
+        "domain": "cilalawi.desa.id"
+    },
+    {
+        "name": "Cipicung",
+        "domain": "cipicung.desa.id"
+    },
+    {
+        "name": "Malangnengah",
+        "domain": "malangnengah-purwakarta.desa.id"
+    },
+    {
+        "name": "Panyindangan",
+        "domain": "panyindangan.desa.id"
+    },
+    {
+        "name": "Pasirmunjul",
+        "domain": "pasirmunjul.desa.id"
+    },
+    {
+        "name": "Sindanglaya",
+        "domain": "sindanglaya-purwakarta.desa.id"
+    },
+    {
+        "name": "Sukajaya",
+        "domain": "sukajaya-purwakarta.desa.id"
+    },
+    {
+        "name": "Sukamaju",
+        "domain": "sukamaju-purwakarta.desa.id"
+    },
+    {
+        "name": "Sukatani",
+        "domain": "sukatani-purwakarta.desa.id"
+    },
+    {
+        "name": "Tajursindang",
+        "domain": "tajursindang.desa.id"
+    },
+    {
+        "name": "Cidahu",
+        "domain": "cidahu.desa.id"
+    },
+    {
+        "name": "Ciherang",
+        "domain": "ciherang.desa.id"
+    },
+    {
+        "name": "Cihuni",
+        "domain": "cihuni.desa.id"
+    },
+    {
+        "name": "Kertajaya",
+        "domain": "kertajaya-purwakarta.desa.id"
+    },
+    {
+        "name": "Lebakanyar",
+        "domain": "lebakanyar.desa.id"
+    },
+    {
+        "name": "Margasari",
+        "domain": "margasari-purwakarta.desa.id"
+    },
+    {     
+        "name": "Pasawahan",
+        "domain": "pasawahan.desa.id"
+    },
+    {
+        "name": "Pasawahan Anyar",
+        "domain": "pasawahananyar.desa.id"
+    },
+    {
+        "name": "Pasawahan Kidul",
+        "domain": "pasawahankidul.desa.id"
+    },
+    {
+        "name": "Sawah Kulon",
+        "domain": "sawahkulon.desa.id"
+    },
+    {
+        "name": "Selaawi",
+        "domain": "selaawi-purwakarta.desa.id"
+    },
+    {
+        "name": "Warung Kadu",
+        "domain": "warungkadu.desa.id"
+    },
+    {
+        "name": "Cibinong",
+        "domain": "cibinong.desa.id"
+    },
+    {
+        "name": "Parakanlima",
+        "domain": "parakanlima.desa.id"
+    },
+    {
+        "name": "Mekargalih",
+        "domain": "mekargalih.desa.id"
+    },
+    {
+        "name": "Kembangkuning",
+        "domain": "kembangkuning-purwakarta.desa.id"
+    },
+    {
+        "name": "Jatimekar",
+        "domain": "jatimekar.desa.id"
+    },
+    {
+        "name": "Jatiluhur",
+        "domain": "jatiluhur.desa.id"
+    },
+    {
+        "name": "Cilegong",
+        "domain": "cilegong.desa.id"
+    },
+    {
+        "name": "Cikaobandung",
+        "domain": "cikaobandung.desa.id"
+    },
+    {
+        "name": "Bunder",
+        "domain": "bunder-purwakarta.desa.id"
+    },
+    {
+        "name": "Cisalada",
+        "domain": "cisalada.desa.id"
+    },
+    {
+        "name": "Kadumekar",
+        "domain": "kadumekar.desa.id"
+    },
+    {
+        "name": "Hegarmanah",
+        "domain": "hegarmanah-purwakarta.desa.id"
+    },
+    {
+        "name": "Maracang",
+        "domain": "maracang.desa.id"
+    },
+    {
+        "name": "Mulyamekar",
+        "domain": "mulyamekar.desa.id"
+    },
+    {
+        "name": "Ciwareng",
+        "domain": "ciwareng.desa.id"
+    },
+    {
+        "name": "Babakancikao",
+        "domain": "babakancikao.desa.id"
+    },
+    {
+        "name": "Cicadas",
+        "domain": "cicadas.desa.id"
+    },
+    {
+        "name": "Cilangkap",
+        "domain": "cilangkap-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibatu",
+        "domain": "cibatu-purwakarta.desa.id"
+    },
+    {
+        "name": "Cibukamanah",
+        "domain": "cibukamanah.desa.id"
+    },
+    {
+        "name": "Cikadu",
+        "domain": "cikadu-purwakarta.desa.id"
+    },
+    {
+        "name": "Cilandak",
+        "domain": "cilandak.desa.id"
+    },
+    {
+        "name": "Cipancur",
+        "domain": "cipancur.desa.id"
+    },
+    {
+        "name": "Ciparungsari",
+        "domain": "ciparungsari.desa.id"
+    },
+    {
+        "name": "Cipinang",
+        "domain": "cipinang-purwakarta.desa.id"
+    },
+    {
+        "name": "Cirangkong",
+        "domain": "cirangkong.desa.id"
+    },
+    {
+        "name": "Karyamekar",
+        "domain": "karyamekar.desa.id"
+    },
+    {
+        "name": "Wanawali",
+        "domain": "wanawali.desa.id"
+    },
+    {
+        "name": "Citalang",
+        "domain": "citalang-purwakarta.desa.id"
+    }
+]
