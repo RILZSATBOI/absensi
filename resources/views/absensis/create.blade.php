@@ -16,6 +16,16 @@
                     </div>
                     @endif
 
+                    {{-- === TAMBAHKAN BLOK INI === --}}
+                    {{-- Flash Message (Notifikasi Error Waktu/Duplikat) --}}
+                    @if (session('error'))
+                    <div class="mb-4 p-4 bg-red-100 border border-red-400 text-red-700 rounded-lg" role="alert">
+                         {!! session('error') !!}
+                    </div>
+                    @endif
+                    {{-- === AKHIR BLOK TAMBAHAN === --}}
+
+
                     {{-- Alert validasi error --}}
                     @if ($errors->any())
                     <div class="mb-4 p-4 text-red-600 bg-red-50 rounded-lg border border-red-200">
@@ -39,6 +49,7 @@
                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
                                    <option value="">-- Pilih Siswa --</option>
                                    @foreach ($siswa as $s)
+                                   {{-- 'old()' akan memilih siswa yang sebelumnya dipilih jika terjadi error --}}
                                    <option value="{{ $s->id }}" {{ old('siswa_id') == $s->id ? 'selected' : '' }}>{{ $s->nama }}</option>
                                    @endforeach
                               </select>
@@ -47,7 +58,14 @@
                          {{-- Tanggal --}}
                          <div>
                               <label for="tanggal" class="block font-medium text-gray-700">Tanggal</label>
-                              <input type="date" name="tanggal" id="tanggal" value="{{ old('tanggal') }}"
+                              {{-- 
+                                   Perubahan di sini: 
+                                   1. Menambahkan 'max' agar tidak bisa memilih tanggal di masa depan.
+                                   2. Menggunakan zona waktu 'Asia/Jakarta' agar akurat.
+                              --}}
+                              <input type="date" name="tanggal" id="tanggal" 
+                                   value="{{ old('tanggal', now()->format('Y-m-d')) }}"
+                                   max="{{ now()->format('Y-m-d') }}"
                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
                          </div>
 
@@ -56,6 +74,7 @@
                               <label for="status" class="block font-medium text-gray-700">Status</label>
                               <select name="status" id="status"
                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                                   {{-- 'old()' akan memilih status yang sebelumnya dipilih --}}
                                    <option value="Hadir" {{ old('status') == 'Hadir' ? 'selected' : '' }}>Hadir</option>
                                    <option value="Izin" {{ old('status') == 'Izin' ? 'selected' : '' }}>Izin</option>
                                    <option value="Sakit" {{ old('status') == 'Sakit' ? 'selected' : '' }}>Sakit</option>
@@ -63,10 +82,9 @@
                               </select>
                          </div>
 
-                         {{-- Keterangan (Penting: Pastikan name="keterangan" ada) --}}
+                         {{-- Keterangan --}}
                          <div>
                               <label for="keterangan" class="block font-medium text-gray-700">Keterangan Tambahan (Opsional)</label>
-                              {{-- Field ini akan mengirim data ke Controller --}}
                               <textarea name="keterangan" id="keterangan" rows="3"
                                    class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500"
                                    placeholder="Contoh: Sakit demam, Izin ada acara keluarga.">{{ old('keterangan') }}</textarea>
@@ -89,3 +107,4 @@
           </div>
      </div>
 </x-app-layout>
+

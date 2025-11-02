@@ -34,7 +34,7 @@
                                        focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm">
                                    @foreach ($kelas as $k)
                                    <option value="{{ $k->id }}" {{ $k->id == $siswa->kelas_id ? 'selected' : '' }}>
-                                        {{ $k->nama_kelas }}
+                                        {{ $k->nama }}
                                    </option>
                                    @endforeach
                               </select>

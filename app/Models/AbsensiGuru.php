@@ -18,7 +18,6 @@ class AbsensiGuru extends Model
           'keterangan',
      ];
 
-     // Relasi: absensi ini milik satu siswa
      public function guru()
      {
           return $this->belongsTo(Guru::class);

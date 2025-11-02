@@ -10,6 +10,9 @@
                <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg p-6">
                     <!-- Header Section with Button and Search -->
                     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+
+                         {{-- Tombol Tambah Guru HANYA MUNCUL UNTUK ADMIN --}}
+                         @if (auth()->user()->role == 'admin')
                          <a href="{{ route('guru.create') }}"
                               class="inline-flex items-center justify-center px-4 py-2 bg-blue-600 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-blue-700 active:bg-blue-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition ease-in-out duration-150">
                               <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -17,8 +20,12 @@
                               </svg>
                               Tambah Guru
                          </a>
+                         @else
+                         {{-- Beri ruang kosong agar search bar tetap di kanan --}}
+                         <div class="w-48"></div>
+                         @endif
 
-                         <!-- Search Form -->
+                         <!-- Search Form (Bisa dilihat semua role) -->
                          <form action="{{ route('guru.index') }}" method="GET" class="w-full sm:w-auto">
                               <div class="flex items-center">
                                    <div class="relative flex-1 sm:w-64">
@@ -60,13 +67,18 @@
                                         <td class="px-6 py-4 whitespace-nowrap">{{ $item->mapel->nama ?? '-' }}</td>
                                         <td class="px-6 py-4 whitespace-nowrap">
                                              <div class="flex items-center gap-3">
-                                                  <a href="{{ route('guru.edit', $item->id) }}"
-                                                       class="text-yellow-500 hover:text-yellow-700 font-medium">
-                                                       Edit
-                                                  </a>
+
+                                                  {{-- Tombol Detail bisa dilihat semua role --}}
                                                   <a href="{{ route('guru.show', $item->id) }}"
                                                        class="text-blue-500 hover:text-blue-700 font-medium">
                                                        Detail
+                                                  </a>
+
+                                                  {{-- Tombol Edit dan Hapus HANYA MUNCUL UNTUK ADMIN --}}
+                                                  @if (auth()->user()->role == 'admin')
+                                                  <a href="{{ route('guru.edit', $item->id) }}"
+                                                       class="text-yellow-500 hover:text-yellow-700 font-medium">
+                                                       Edit
                                                   </a>
                                                   <form action="{{ route('guru.destroy', $item->id) }}" method="POST" onsubmit="return confirm('Yakin mau hapus?')">
                                                        @csrf
@@ -75,6 +87,8 @@
                                                             Hapus
                                                        </button>
                                                   </form>
+                                                  @endif
+
                                              </div>
                                         </td>
                                    </tr>
